@@ -32,10 +32,40 @@ public class Krishna {
 }
 ```
 
-- 🏆 Hackathon builder: **IEEE GeoAI Hackathon**, **Devnovate Ideathon**, **Code Red '26**
+- 💼 **Summer intern at Solasta Minds**: built a mental-wellness platform in Next.js, Prisma and Postgres on AWS
+- 🏆 Hackathon builder: **IEEE GeoAI Hackathon** (Phase 2 finals), **wHACKiest 2026**, **Code Red '26**
 - 🧠 Like ML from first principles: wrote **LoRA + a GPT transformer from scratch** and tested what LoRA really does
 - ☁️ Shipped on **AWS** (Bedrock, Lambda, DynamoDB, CDK), **Vercel** and **Render**
 - 🤝 Open to **internships, collabs and open source**
+
+---
+
+## 💼 experience
+
+<table>
+  <tr>
+    <td valign="top">
+      <h3>🧠 Full-Stack Developer Intern · Solasta Minds</h3>
+      <p><sub>Apr 2026 – Jun 2026 · 3 months · consultancy project with CHRIST University's CSE department</sub></p>
+      <p>Solasta Minds is an invite-only <b>B2B mental-wellness platform</b> that lets organisations offer assessments, counselling and workshops to their employees. I worked across the whole product, from Figma to the database:</p>
+      <ul>
+        <li>🎨 <b>Designed the UI/UX and user flows in Figma</b> around one journey: <i>assessment → score → recommendation → consultation or workshop</i></li>
+        <li>🧩 <b>Built the frontend</b> in Next.js, React, TypeScript and Tailwind: admin and user dashboards, authentication, the assessment library and results, counsellor booking, and the online session screen</li>
+        <li>🔐 Designed separate interfaces for <b>5 user roles</b>: Super Admin, Org Admin, Counsellor, Counsellor Assistant and End User</li>
+        <li>🗄️ Wrote <b>Next.js API routes</b> for assessment creation, retrieval and results, using <b>Prisma + PostgreSQL on AWS RDS</b>, with media on <b>S3</b></li>
+        <li>🔧 Connected the frontend to the backend and debugged routing, API and integration issues</li>
+      </ul>
+      <p>Frontend and backend were both complete by the end of the internship. Client testing and deployment carried on afterwards.</p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS%20RDS%20%2B%20S3-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -67,7 +97,7 @@ public class Krishna {
   <img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,dart&perline=6" alt="languages" /><br/>
   <img src="https://skillicons.dev/icons?i=nextjs,react,angular,tailwind,threejs,flutter&perline=6" alt="frontend" /><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,pytorch,sklearn&perline=5" alt="backend & ml" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,aws,vercel,git,linux&perline=7" alt="data & infra" />
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,mongodb,aws,vercel,git,linux,figma&perline=9" alt="data & infra" />
 </p>
 
 ---
@@ -79,7 +109,8 @@ public class Krishna {
     <td width="50%" valign="top">
       <h3>🛠️ <a href="https://github.com/Krishna-cpp/kaamsetu">KaamSetu · काम सेतु</a></h3>
       <p>A voice-first job network for India's informal workers. Workers sign up with a <b>Telegram voice note or a phone call</b> in Hindi, Marathi or English. Employers <i>say</i> a job out loud and get ranked, explained matches on a live map.</p>
-      <p><sub>Devnovate Ideathon 2026 · Team Meteora · I built the full-stack side</sub></p>
+      <p>Built for the people it's for: workers need no reading, no typing and no English, and it even works over a <b>plain phone call</b> with no smartphone. Workers keep their full wage (a middleman takes up to <b>30%</b>), and employers pay a small fee only when a hire actually happens.</p>
+      <p><sub>wHACKiest 2026 Ideathon · Track 4 · Team Meteora (4) · my role: full-stack, and I maintain the repo</sub></p>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
       <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" />
@@ -91,7 +122,8 @@ public class Krishna {
     <td width="50%" valign="top">
       <h3>🌲 <a href="https://github.com/Krishna-cpp/canopy-watch">CanopyWatch</a></h3>
       <p>A dashboard that tracks forest loss across <b>all of India</b> from 30 m satellite data (2000–2024). It finds statistically significant loss hotspots (Getis-Ord Gi*) on an H3 hex grid and uses a Random Forest to forecast <b>where loss is likely next year</b>.</p>
-      <p><sub>IEEE GeoAI Hackathon 2026 · team of 3</sub></p>
+      <p>📌 Measured <b>2.44 M ha</b> of tree cover lost since 2001. The risk model scored <b>AUC 0.991</b>, against 0.977 for a just-repeat-last-year baseline, on 14,587 held-out hex-years.</p>
+      <p><sub>IEEE GeoAI Hackathon 2026 · Phase 2 finals · team of 3</sub></p>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -162,7 +194,7 @@ public class Krishna {
 | 🛒 [**NEXORA**](https://github.com/Krishna-cpp/nexora-recreation) · [live](https://nexora-recreation.vercel.app) | Pixel-accurate storefront rebuild with a **3D PC builder**, GSAP scroll effects, cart, promo codes and wishlist | React 19 · Tailwind · three.js · GSAP · Zustand |
 | 🎓 [**LMS**](https://github.com/Krishna-cpp/lms-fullstack-system) | Learning management system with courses, quizzes, assignments and certificates, on a 3NF schema with tuned indexes | Angular · Node · Express · MySQL |
 | 🏋️ [**Gym Management API**](https://github.com/Krishna-cpp/gym-management-system) | Gym chain backend for plans, trainers, class booking, attendance and payments | Node · Express · MongoDB · JWT |
-| 🌐 [**TCP Performance Analyzer**](https://github.com/Krishna-cpp/tcp-performance-analyzer) | Multi-threaded TCP server and load generator that measures RTT and throughput (~7.9k req/s) | C++ · Linux sockets · std::thread |
+| 🌐 [**TCP Performance Analyzer**](https://github.com/Krishna-cpp/tcp-performance-analyzer) | Multi-threaded TCP server + load generator measuring p50/p95/p99 latency. Connection reuse gave **11× the throughput** of a new connection per request | C++ · Linux sockets · std::thread |
 | 📅 [**Slot Booking App**](https://github.com/Krishna-cpp/slot-booking-app) | Room and court booking app that blocks double-bookings and saves bookings on the device | Flutter · Dart · Provider |
 | 🎟️ [**Movie Ticket Booking**](https://github.com/Krishna-cpp/movie-ticket-booking-system) | Cinema booking flow with seat selection | Angular · TypeScript |
 
