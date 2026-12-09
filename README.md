@@ -1,11 +1,11 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1f4037,50:2c7a4b,100:99f2c8&text=Krishna%20Kumar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=CS%20undergrad%20%E2%80%A2%20backend%20%E2%80%A2%20problem%20solver&descAlignY=60&descSize=18&animation=fadeIn" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1f4037,50:2c7a4b,100:99f2c8&text=Krishna%20Kumar&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=full-stack%20%E2%80%A2%20ML%20%E2%80%A2%20hackathon%20builder&descAlignY=60&descSize=18&animation=fadeIn" alt="header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Krishna-cpp">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=7EE8A8&center=true&vCenter=true&width=600&lines=hey%2C+i'm+Krishna+%F0%9F%8C%BF;i+build+things+for+the+web+and+the+backend;Java+%E2%80%A2+TypeScript+%E2%80%A2+JavaScript+%E2%80%A2+C%2B%2B;currently+shipping+side+projects+%F0%9F%9A%80" alt="typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=7EE8A8&center=true&vCenter=true&width=640&lines=hey%2C+i'm+Krishna+%F0%9F%8C%BF;i+ship+full-stack+apps+with+ML+inside;built+LoRA+%2B+a+GPT+from+scratch+in+PyTorch;voice+AI+%E2%80%A2+satellite+data+%E2%80%A2+health+tech" alt="typing intro" />
   </a>
 </p>
 
@@ -21,79 +21,128 @@
 
 ```java
 public class Krishna {
-    String role       = "Computer Science Undergraduate";
-    String focus      = "Software development · Backend systems · Problem solving";
-    String[] building = { "academic projects", "personal projects", "whatever's next" };
-    String vibe       = "lo-fi on, terminal open, coffee nearby ☕";
+    String role   = "CS undergrad @ Christ University";
+    String[] does = { "full-stack web apps", "machine learning", "backend & APIs" };
+    String style  = "build the real thing, measure it, write down what I learned";
+    String vibe   = "lo-fi on, terminal open, coffee nearby ☕";
 
     public String currentGoal() {
-        return "Write clean code, ship real things, learn something every day.";
+        return "Ship products people actually use, with the ML to back them up.";
     }
 }
 ```
 
-- 🛠️ I like building **end-to-end**: a clean UI on top, solid logic underneath
-- ☕ Comfortable with **OOP in Java**, and growing into **backend & system design**
-- 🧩 I solve DSA problems to keep my brain sharp
-- 🌱 Currently learning: **Spring Boot · REST APIs · databases**
-- 🤝 Open to: **internships, collabs, and open-source contributions**
+- 🏆 Hackathon builder: **IEEE GeoAI Hackathon**, **Devnovate Ideathon**, **Code Red '26**
+- 🧠 Like ML from first principles: wrote **LoRA + a GPT transformer from scratch** and tested what LoRA really does
+- ☁️ Shipped on **AWS** (Bedrock, Lambda, DynamoDB, CDK), **Vercel** and **Render**
+- 🤝 Open to **internships, collabs and open source**
 
 ---
 
 ## 🧰 tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,js,ts,html,css&perline=7" alt="languages" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=angular,nodejs,express,mysql,mongodb,git,github,vscode,idea,linux&perline=10" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,dart&perline=6" alt="languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,angular,tailwind,threejs,flutter&perline=6" alt="frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,pytorch,sklearn&perline=5" alt="backend & ml" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,aws,vercel,git,linux&perline=7" alt="data & infra" />
 </p>
 
 ---
 
-## 🚀 featured projects
+## 🏆 hackathon builds
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 <a href="https://github.com/Krishna-cpp/movie-ticket-booking-system">Movie Ticket Booking</a></h3>
-      <p>Angular app that simulates booking a movie ticket, with seat selection and a full booking flow.</p>
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <h3>🛠️ <a href="https://github.com/Krishna-cpp/kaamsetu">KaamSetu · काम सेतु</a></h3>
+      <p>A voice-first job network for India's informal workers. Workers sign up with a <b>Telegram voice note or a phone call</b> in Hindi, Marathi or English. Employers <i>say</i> a job out loud and get ranked, explained matches on a live map.</p>
+      <p><sub>Devnovate Ideathon 2026 · Team Meteora · I built the full-stack side</sub></p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+      <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" />
+      <img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square" />
+      <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+      <br/><br/>
+      <a href="https://main.d1ro3ffmsok6d8.amplifyapp.com"><img src="https://img.shields.io/badge/▶%20live%20demo-2c7a4b?style=for-the-badge" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/Krishna-cpp/employee-tax-calculator-java">Employee Tax Calculator</a></h3>
-      <p>Menu-driven tax calculator built on object-oriented design, with input validation throughout.</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/OOP-2c7a4b?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏋️ <a href="https://github.com/Krishna-cpp/gym-management-system">Gym Management System</a></h3>
-      <p>System for managing gym members, plans and day-to-day operations.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/Krishna-cpp/E-commerce-Product-Page">E-commerce Product Page</a></h3>
-      <p>Responsive product page with a clean, storefront-style layout.</p>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      <h3>🌲 <a href="https://github.com/Krishna-cpp/canopy-watch">CanopyWatch</a></h3>
+      <p>A dashboard that tracks forest loss across <b>all of India</b> from 30 m satellite data (2000–2024). It finds statistically significant loss hotspots (Getis-Ord Gi*) on an H3 hex grid and uses a Random Forest to forecast <b>where loss is likely next year</b>.</p>
+      <p><sub>IEEE GeoAI Hackathon 2026 · team of 3</sub></p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/H3-2c7a4b?style=flat-square" />
+      <br/><br/>
+      <a href="https://canopy-watch-three.vercel.app"><img src="https://img.shields.io/badge/▶%20live%20demo-2c7a4b?style=for-the-badge" /></a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>✅ <a href="https://github.com/Krishna-cpp/todo-list-web-app">To-Do List App</a></h3>
-      <p>Lightweight task manager that shows off DOM manipulation and live UI updates.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/Krishna-cpp/personal-portfolio-website">Portfolio Website</a></h3>
-      <p>My corner of the internet: who I am, what I build, and how to reach me.</p>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+    <td colspan="2" valign="top">
+      <h3>💗 <a href="https://github.com/Krishna-cpp/mindmom-ai">MindMom AI</a></h3>
+      <p>A private screening prototype for <b>postpartum depression</b> in India, with a mother's app, a clinician console and an ASHA-worker mode. The ML service (LightGBM + SHAP + change-point detection) flags mothers who may need support. It never diagnoses, and its crisis pathway works without the AI. Sensitive fields are encrypted, the audit log is hash-chained, and a red-team suite tests the crisis flow.</p>
+      <p><sub>Code Red '26 · BMSIT&M · Unisys problem statement · prototype on synthetic data, not clinically validated</sub></p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/LightGBM-2c7a4b?style=flat-square" />
+      <img src="https://img.shields.io/badge/SHAP-ff7eb6?style=flat-square" />
     </td>
   </tr>
 </table>
+
+---
+
+## 🧠 machine learning & research
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔬 <a href="https://github.com/Krishna-cpp/lora-from-scratch">LoRA from Scratch</a></h3>
+      <p>LoRA <b>and</b> a GPT-style transformer written from scratch in PyTorch (no HuggingFace, no <code>peft</code>), plus a controlled study against full fine-tuning.</p>
+      <p>📌 LoRA on all layers got <b>89%</b> of full fine-tuning's gain with <b>9%</b> of the parameters. It also showed that <i>"LoRA forgets less"</i> mostly means <i>"LoRA learns less"</i>.</p>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+      <img src="https://github.com/Krishna-cpp/lora-from-scratch/actions/workflows/tests.yml/badge.svg" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 <a href="https://github.com/Krishna-cpp/ts-benchmark">ts-benchmark</a></h3>
+      <p>9 forecasting models compared fairly with rolling backtests and significance tests: baselines, ETS/Theta/SARIMA, gradient boosting and IBM's <b>Granite TinyTimeMixer</b>. Then scaled to 600 series, with a model that recommends which forecaster to use.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://github.com/Krishna-cpp/ts-benchmark/actions/workflows/ci.yml/badge.svg" />
+      <br/><br/>
+      <a href="https://krishna-cpp.github.io/ts-benchmark/"><img src="https://img.shields.io/badge/▶%20interactive%20explorer-2c7a4b?style=for-the-badge" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://github.com/Krishna-cpp/movie-recommender">CineMatch</a></h3>
+      <p>A Netflix-style hybrid recommender on MovieLens 100K. It blends co-watch, taste and genre similarity, and has a <i>niche ⟷ mainstream</i> slider.</p>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>💧 <a href="https://github.com/Krishna-cpp/water-quality-risk-predictor">Water Quality Risk Predictor</a></h3>
+      <p>Sorts water samples into Safe / Moderate / High / Unsafe and <b>explains why</b> in plain language against WHO/EPA limits. Handles single samples or CSV batches. Built for SDG 6.</p>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## ⚙️ full-stack & systems
+
+| project | what it is | stack |
+|---|---|---|
+| 🛒 [**NEXORA**](https://github.com/Krishna-cpp/nexora-recreation) · [live](https://nexora-recreation.vercel.app) | Pixel-accurate storefront rebuild with a **3D PC builder**, GSAP scroll effects, cart, promo codes and wishlist | React 19 · Tailwind · three.js · GSAP · Zustand |
+| 🎓 [**LMS**](https://github.com/Krishna-cpp/lms-fullstack-system) | Learning management system with courses, quizzes, assignments and certificates, on a 3NF schema with tuned indexes | Angular · Node · Express · MySQL |
+| 🏋️ [**Gym Management API**](https://github.com/Krishna-cpp/gym-management-system) | Gym chain backend for plans, trainers, class booking, attendance and payments | Node · Express · MongoDB · JWT |
+| 🌐 [**TCP Performance Analyzer**](https://github.com/Krishna-cpp/tcp-performance-analyzer) | Multi-threaded TCP server and load generator that measures RTT and throughput (~7.9k req/s) | C++ · Linux sockets · std::thread |
+| 📅 [**Slot Booking App**](https://github.com/Krishna-cpp/slot-booking-app) | Room and court booking app that blocks double-bookings and saves bookings on the device | Flutter · Dart · Provider |
+| 🎟️ [**Movie Ticket Booking**](https://github.com/Krishna-cpp/movie-ticket-booking-system) | Cinema booking flow with seat selection | Angular · TypeScript |
 
 <p align="center"><a href="https://github.com/Krishna-cpp?tab=repositories"><b>→ see all repositories</b></a></p>
 
@@ -103,7 +152,7 @@ public class Krishna {
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Krishna-cpp&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7EE8A8&icon_color=ff7eb6&text_color=c9d1d9&rank_icon=github" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishna-cpp&layout=compact&hide_border=true&bg_color=0d1117&title_color=7EE8A8&text_color=c9d1d9&langs_count=6" alt="top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishna-cpp&layout=compact&hide_border=true&bg_color=0d1117&title_color=7EE8A8&text_color=c9d1d9&langs_count=6&exclude_repo=birthday-riri,birthday-site,birthday-wish,rakhi-birthday" alt="top languages" />
 </p>
 
 <p align="center">
@@ -120,7 +169,6 @@ public class Krishna {
 
 <p align="center">
   <a href="https://github.com/Krishna-cpp"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <!-- 👇 swap in your real links, then delete this comment -->
   <a href="https://www.linkedin.com/in/krishna-kumar-2aba79315/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:krishnasingh1007.k@gmail.com"><img src="https://img.shields.io/badge/Email-ff7eb6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://leetcode.com/u/Krishna-cpp/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
